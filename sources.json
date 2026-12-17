@@ -1,0 +1,28 @@
+{
+  "verified": "2026-12-17",
+  "source": "https://yandex.ru/maps/org/dom_byta/105146027048/",
+  "name": "Дом Быта",
+  "address": "Москва, ул. Грина, 7",
+  "phone": "+7 (910) 865-35-35",
+  "hours": "Ежедневно 10:00–21:00",
+  "confirmedFeatures": [
+    "Изготовление ключей",
+    "Ремонт обуви"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/14329771/2a000001947b5f757f12802c6b70e4e00b37/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/13294935/2a00000192ae6c31e8a2081cf59c31d451bb/XXL_height"
+    },
+    {
+      "file": "photo-3.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/15131175/2a0000019585f358a769bee5675885f73d4c/XXL_height"
+    }
+  ],
+  "logo": null,
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
